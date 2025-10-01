@@ -1,1 +1,42 @@
+@font-face {
+    font-family: "Inconsolata";
+    src: url("/fonts/Inconsolata") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 @import "tailwindcss";
+
+@theme inline{
+    --color-primary: var(--clr-dark-gray);
+    --color-secondary: var(--clr-gray);
+
+    --color-bg1: var(--clr-pink);
+    --color-bg2: var(--clr-blue);
+
+    --color-bgcard1: var(--clr-light-pink);
+
+    --color-teal1: var(--clr-teal);
+    --color-teal2: var(--clr-dark-teal);
+    --color-yellow1: var(--clr-yellow);
+    --color-yellow2: var(--clr-dark-yellow);
+
+    --font-family-ffbase: var(--ff-INCONSOLATA);
+}
+
+@layer base {
+    :root{
+        --ff-INCONSOLATA: 'Inconsolata', monospace;
+
+        --clr-pink: #FCE7F3;
+        --clr-blue: #DBEAFE;
+        --clr-light-pink: #f8e8f1;
+        --clr-teal: #4C9AAD;
+        --clr-dark-teal: #115E59;
+        --clr-yellow: #FACC15;
+        --clr-dark-yellow: #CA8A04;
+        --clr-dark-gray: #1F2937;
+        --clr-gray: #d0d5df;
+    }        
+}
